@@ -5,7 +5,7 @@
   "repo": "benja0496-cmd/fm-1-control",
   "kind": "instrument",
   "license": "GPL-3.0-or-later",
-  "summary": "Compatible with Baud Girl: for an FM-1 running the Baud Girl FM-1+VA firmware only, not the original firmware. Controls the synth over USB in both directions, brings its USB audio onto the MPC track, and plays the DX7 banks found on the MPC, unsaved until you hold SAVE. French or English screen. Needs the hardware. Not affiliated with Baud Girl.",
+  "summary": "Compatible with Baud Girl: for an FM-1 running the Baud Girl FM-1+VA firmware only, not the original firmware. Controls the synth over USB in both directions, brings its USB audio onto the MPC track, and plays the DX7 patches found on the MPC (search, favourites, random). French or English screen. Needs the hardware. Not affiliated with Baud Girl.",
   "style": "utility",
   "tags": [
     "hardware-synth",
@@ -16,6 +16,6 @@
     "fm"
   ],
   "asset_pattern": "FM-1-Control-[0-9]*-mpc-armv7.zip",
-  "screenshot": "https://raw.githubusercontent.com/benja0496-cmd/fm-1-control/86a2bf07d9488f6667339717092215a74fd09cab/docs/screenshots/fm1-en-dx7.png",
+  "screenshot": "https://raw.githubusercontent.com/benja0496-cmd/fm-1-control/d624c426f987f9c7f33cddd9b926103da64bb5c8/docs/screenshots/fm1-en-dx7.png",
   "min_os": "3.10.1"
 }
